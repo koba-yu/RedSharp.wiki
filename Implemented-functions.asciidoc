@@ -1,5 +1,5 @@
 |===
-|Red function name|Corresponding.NET method
+|Red function name|Corresponding .NET method
 
 |https://github.com/koba-yu/RedSharp/blob/master/file/get-files.red[file/get-files]
 |https://referencesource.microsoft.com/#mscorlib/system/io/directory.cs,f9704790d3b23471[Directory.GetFiles]
