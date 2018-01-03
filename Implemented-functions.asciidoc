@@ -1,12 +1,12 @@
 |===
 |Red function name|Corresponding .NET method
 
-|https://github.com/koba-yu/RedSharp/blob/master/file/get-files.red[file/get-files]
+|https://github.com/koba-yu/RedSharp/blob/1972c6e292ce0af5b6e078ec3aa0bf8f9cb99893/source/file.red#L8[file/get-files]
 |https://referencesource.microsoft.com/#mscorlib/system/io/directory.cs,f9704790d3b23471[Directory.GetFiles]
 
-|https://github.com/koba-yu/RedSharp/blob/master/path/change-extension.red[path/change-extension]
+|https://github.com/koba-yu/RedSharp/blob/1972c6e292ce0af5b6e078ec3aa0bf8f9cb99893/source/file.red#L22[file/change-extension]
 |https://referencesource.microsoft.com/#mscorlib/system/io/path.cs,8b380aa7025bf5f6[Path.ChangeExtension]
 
-|https://github.com/koba-yu/RedSharp/blob/master/string/join.red[string/join]
+|https://github.com/koba-yu/RedSharp/blob/master/source/string.red#L8[string/join]
 |https://referencesource.microsoft.com/#mscorlib/system/string.cs,da0d95b54df01dcf[string.Join]
 |===
